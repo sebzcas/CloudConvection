@@ -13,8 +13,8 @@ The project is organized as two cooperating services:
 
 | Component                                                       | Responsibility                                                                                                                                                        |
 |-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[convec-control](https://github.com/<OWNER>/convec-control)** | Owns task orchestration and authoritative task state. Creates executions, schedules and dispatches work, applies retry/recovery policies, and aggregates batch state. |
-| **[convec-runtime](https://github.com/<OWNER>/convec-runtime)** | Consumes dispatched work, acquires execution leases, runs handlers, reports outcomes, and provides cloud-provider and cloud-operation modules.                        |
+| **[convec-control](https://github.com/sebzcas/convec-control)** | Owns task orchestration and authoritative task state. Creates executions, schedules and dispatches work, applies retry/recovery policies, and aggregates batch state. |
+| **[convec-runtime](https://github.com/sebzcas/convec-runtime)** | Consumes dispatched work, acquires execution leases, runs handlers, reports outcomes, and provides cloud-provider and cloud-operation modules.                        |
 
 ## Architecture at a glance
 
@@ -98,31 +98,6 @@ The database is the source of truth for task and execution state. Redis Streams 
 
 The balance controllers calculate allocation plans. The actual migration lifecycle is handled by the migration component and its calling handlers; allocation logic should not be mistaken for migration execution.
 
-## Repository layout
-
-```text
-CloudConvection/
-├── README.md
-├── docs/
-│   └── architecture.md
-├── convec-control/
-│   ├── README.md
-│   └── docs/
-│       ├── task-orchestration.md
-│       ├── dispatch-and-recovery.md
-│       └── batch-orchestration.md
-└── convec-runtime/
-    ├── README.md
-    └── docs/
-        ├── execution-lifecycle.md
-        ├── handler-development.md
-        ├── cloud-providers.md
-        ├── cloud-operations.md
-        └── migration-allocation.md
-```
-
-The component-specific documents are placed next to the component they describe. The root `docs/architecture.md` explains cross-component interactions.
-
 ## Important design boundaries
 
 ### Delivery is not exactly-once execution
@@ -150,8 +125,8 @@ That agent layer is a **future direction**, not a capability claimed by the curr
 ## Documentation map
 
 - [Architecture](docs/architecture.md)
-- [Control component](convec-control/README.md)
-- [Runtime component](convec-runtime/README.md)
+- [Control component](https://github.com/sebzcas/convec-control/README.md)
+- [Runtime component](https://github.com/sebzcas/convec-runtime/README.md)
 
 ## Scope and verification
 
