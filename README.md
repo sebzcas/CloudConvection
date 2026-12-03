@@ -125,8 +125,8 @@ That agent layer is a **future direction**, not a capability claimed by the curr
 ## Documentation map
 
 - [Architecture](docs/architecture.md)
-- [Control component](https://github.com/sebzcas/convec-control/README.md)
-- [Runtime component](https://github.com/sebzcas/convec-runtime/README.md)
+- [Control component](https://github.com/sebzcas/convec-control/blob/main/README.md)
+- [Runtime component](https://github.com/sebzcas/convec-runtime/blob/main/README.md)
 
 ## Scope and verification
 
